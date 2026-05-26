@@ -1,0 +1,5 @@
+model,train_dataset,test_dataset,miou,foreground_iou,pixel_acc,iou_background,eval_file
+TBF-Net,Trans10K-v2,MSD,0.672921,0.514733,0.856769,0.831110,eval_trans10k_tbfnet_to_msd_test.json
+TBF-Net,Trans10K-v2,TROSD,0.644028,0.382664,0.910632,0.905391,eval_trans10k_tbfnet_to_trosd_test.json
+TBF-Net,MSD,TROSD,0.515881,0.193022,0.844729,0.838739,eval_journal_msd_tbfnet_40ep_to_trosd_test.json
+TBF-Net,TROSD,MSD,0.551896,0.283343,0.832349,0.820448,eval_journal_trosd_tbfnet_40ep_to_msd_test.json

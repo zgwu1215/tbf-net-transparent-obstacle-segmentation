@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision>=0.16
+numpy>=1.23
+opencv-python>=4.8
+Pillow>=9.4
+tqdm>=4.66
+matplotlib>=3.7
+transformers>=4.39
+pytest>=7.0

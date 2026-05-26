@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "TBF-Net: Lightweight Boundary-Aware Transparent Obstacle Segmentation for AGV Perception"
+authors:
+  - family-names: "Zeng"
+    given-names: "Yuchen"
+  - family-names: "Ye"
+    given-names: "Run"
+  - family-names: "Yang"
+    given-names: "Shaman"
+  - family-names: "Zhang"
+    given-names: "Cheng"
+  - family-names: "Yan"
+    given-names: "Bin"
+  - family-names: "Zhou"
+    given-names: "Xiaojia"
+date-released: "2026-05-26"
+license: "MIT"

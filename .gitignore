@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Runtime outputs
+runs/
+outputs/
+logs/
+wandb/
+.hf_cache/
+
+# Local data
+data/
+datasets/
+
+# Large or local artifacts
+*.bag
+*.avi
+*.mp4
+*.onnx
+*.pth
+*.ckpt
+
+# Keep the released inference checkpoint
+!checkpoints/tbfnet_trans10k_binary_384.pt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
