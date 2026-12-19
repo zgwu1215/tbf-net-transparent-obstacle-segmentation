@@ -29,8 +29,10 @@ datasets/
 *.pth
 *.ckpt
 
-# Keep the released inference checkpoint
-!checkpoints/tbfnet_trans10k_binary_384.pt
+*.pt
+!checkpoints/tbfnet_1572.pt
+!checkpoints/tbfnet_1582.pt
+!checkpoints/tbfnet_1592.pt
 
 # OS/editor files
 .DS_Store

@@ -1,6 +1,0 @@
-model,family,variant,params_m,flops_g_384,fps_384,gpu_memory_mb_384,flops_g_512,fps_512,gpu_memory_mb_512,device,warmup,iters
-TBF-Net,mobile_trans_segnet,fusion_edge_aux,3.793,2.025,91.938,36.906,3.600,97.984,53.656,cuda,30,100
-Baseline (MobileNetV3 + ASPP),legacy_mobilenet_aspp,full,11.709,2.729,83.473,68.104,4.850,94.886,85.167,cuda,30,100
-LR-ASPP MobileNetV3,torchvision_lraspp_mnv3,full,3.218,1.169,99.206,34.699,2.078,98.910,51.449,cuda,30,100
-DeepLabV3 MobileNetV3,torchvision_deeplab_mnv3,full,11.020,5.594,73.860,68.571,9.943,85.563,82.540,cuda,30,100
-SegFormer-B0,hf_segformer_b0,full,3.714,3.805,88.352,107.194,6.764,90.535,173.516,cuda,30,100

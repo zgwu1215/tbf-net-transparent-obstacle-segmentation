@@ -1,8 +1,0 @@
-group,run_name,params_m,miou,pixel_acc,iou_background,iou_transparent,protocol
-baseline,binary_A0_baseline_20ep,11.709,0.903203,0.958364,0.943593,0.862814,20ep fair
-improvement_1,binary_A1_fusion_20ep,3.738,0.913751,0.963149,0.949919,0.877583,20ep fair
-improvement_2,binary_B7_fusion_boundaryloss_r2w2_12ep,3.738,0.914876,0.963778,0.950860,0.878891,20ep fair
-improvement_3,binary_B3_fusion_edgeaux_20ep,3.793,0.915503,0.964060,0.951236,0.879770,20ep fair
-final,binary_F1_fusion_edgeaux_boundary_r2w2_20ep,3.793,0.917605,0.965035,0.952557,0.882652,20ep fair
-external,binary_C1_tvlraspp_mnv3_8ep,3.218,0.897440,0.955786,0.940257,0.854624,8ep screening
-external,binary_C2_tvdeeplab_mnv3_8ep,11.020,0.896306,0.955099,0.939208,0.853404,8ep screening

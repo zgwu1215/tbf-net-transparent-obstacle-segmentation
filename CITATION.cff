@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the associated paper."
-title: "TBF-Net: Lightweight Boundary-Aware Transparent Obstacle Segmentation for AGV Perception"
+title: "TBF-Net: scale-disagreement modulation and spatially gated decoding for transparent obstacle segmentation"
 authors:
   - family-names: "Zeng"
     given-names: "Yuchen"
@@ -14,6 +14,7 @@ authors:
     given-names: "Bin"
   - family-names: "Zhou"
     given-names: "Xiaojia"
-date-released: "2026-05-26"
-license: "MIT"
+license:
+  - MIT
+  - CC-BY-NC-4.0
 repository-code: "https://github.com/zgwu1215/tbf-net-transparent-obstacle-segmentation"
